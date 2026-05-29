@@ -1,56 +1,203 @@
-# Welcome to your Expo app 👋
+# CourseIQ 🚀
 
-This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
+CourseIQ is a gamified AI-powered learning platform that generates personalized learning paths for any topic using Google Gemini AI. The application combines AI-generated courses, quizzes, achievements, XP progression, daily quests, and interactive learning experiences to keep users engaged while mastering new skills.
 
-## Get started
+---
 
-1. Install dependencies
+## Features
 
-   ```bash
-   npm install
-   ```
+### 🤖 AI-Powered Course Generation
 
-2. Start the app
+* Generate complete learning roadmaps for any topic.
+* AI creates:
 
-   ```bash
-   npx expo start
-   ```
+  * Chapters
+  * Subtopics
+  * Lesson content
+  * Quiz questions
+* Personalized learning based on selected difficulty levels.
 
-In the output, you'll find options to open the app in a
+### 🎮 Gamified Learning Experience
 
-- [development build](https://docs.expo.dev/develop/development-builds/introduction/)
-- [Android emulator](https://docs.expo.dev/workflow/android-studio-emulator/)
-- [iOS simulator](https://docs.expo.dev/workflow/ios-simulator/)
-- [Expo Go](https://expo.dev/go), a limited sandbox for trying out app development with Expo
+* XP and Leveling System
+* Gems and Rewards
+* Daily Quests
+* Achievement & Trophy System
+* Learning Streak Tracking
 
-You can start developing by editing the files inside the **app** directory. This project uses [file-based routing](https://docs.expo.dev/router/introduction).
+### 📚 Interactive Learning
 
-## Get a fresh project
+* Structured chapters and lessons
+* Quiz-based validation
+* Progress tracking
+* Course completion rewards
 
-When you're ready, run:
+### 👤 User Management
+
+* Secure authentication using Clerk
+* User profiles and avatars
+* Persistent learning progress
+* Cross-session synchronization
+
+### 📊 Progress Analytics
+
+* Learning statistics
+* XP history
+* Progress visualization
+* Achievement tracking
+
+---
+
+## Tech Stack
+
+### Frontend
+
+* React Native
+* Expo
+* TypeScript
+* Expo Router
+
+### Authentication
+
+* Clerk Authentication
+
+### Database
+
+* Supabase PostgreSQL
+* Drizzle ORM
+
+### AI Integration
+
+* Google Gemini AI
+
+### Deployment
+
+* Expo Application Services (EAS)
+
+---
+
+## Project Architecture
+
+User
+↓
+Clerk Authentication
+↓
+React Context API
+↓
+Supabase Database
+↓
+Gemini AI Integration
+↓
+React Native UI
+
+---
+
+## Main Modules
+
+### Camp
+
+The central learning hub where users generate and manage AI-created courses.
+
+### Quests
+
+Daily challenges and achievement tracking.
+
+### Stats
+
+Learning analytics, XP history, and milestone tracking.
+
+### Profile
+
+User settings, avatar management, and account information.
+
+---
+
+## Installation
+
+### Clone Repository
 
 ```bash
-npm run reset-project
+git clone https://github.com/madhu123428/CourseIQ.git
+cd CourseIQ
 ```
 
-This command will move the starter code to the **app-example** directory and create a blank **app** directory where you can start developing.
+### Install Dependencies
 
-### Other setup steps
+```bash
+npm install
+```
 
-- To set up ESLint for linting, run `npx expo lint`, or follow our guide on ["Using ESLint and Prettier"](https://docs.expo.dev/guides/using-eslint/)
-- If you'd like to set up unit testing, follow our guide on ["Unit Testing with Jest"](https://docs.expo.dev/develop/unit-testing/)
-- Learn more about the TypeScript setup in this template in our guide on ["Using TypeScript"](https://docs.expo.dev/guides/typescript/)
+### Run Application
 
-## Learn more
+```bash
+npx expo start
+```
 
-To learn more about developing your project with Expo, look at the following resources:
+---
 
-- [Expo documentation](https://docs.expo.dev/): Learn fundamentals, or go into advanced topics with our [guides](https://docs.expo.dev/guides).
-- [Learn Expo tutorial](https://docs.expo.dev/tutorial/introduction/): Follow a step-by-step tutorial where you'll create a project that runs on Android, iOS, and the web.
+## Android APK
 
-## Join the community
+Download the latest Android APK from the Releases section:
 
-Join our community of developers creating universal apps.
+https://github.com/madhu123428/CourseIQ/releases
 
-- [Expo on GitHub](https://github.com/expo/expo): View our open source platform and contribute.
-- [Discord community](https://chat.expo.dev): Chat with Expo users and ask questions.
+---
+
+## Build Commands
+
+### APK Build
+
+```bash
+eas build -p android --profile preview
+```
+
+### Production AAB Build
+
+```bash
+eas build -p android --profile production
+```
+
+---
+
+## Screenshots
+
+Add screenshots here after uploading them.
+
+### Home Screen
+
+![Home](screenshots/home.png)
+
+### Course Generation
+
+![Course Generation](screenshots/course-generation.png)
+
+### Learning Dashboard
+
+![Dashboard](screenshots/dashboard.png)
+
+---
+
+## Future Improvements
+
+* AI Voice Tutor
+* Leaderboards
+* Multiplayer Learning Challenges
+* Offline Course Access
+* Personalized Learning Recommendations
+* Course Sharing
+
+---
+
+## Author
+
+Madhu Sudhan
+
+LinkedIn: https://linkedin.com/in/madhusudhan-dev
+
+GitHub: https://github.com/madhusudhan-dev
+
+---
+
+## License
+
+This project is developed for educational and portfolio purposes.
